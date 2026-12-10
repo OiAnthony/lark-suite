@@ -3,7 +3,7 @@
   "cliVersion": "1.0.100",
   "releaseUrl": "https://github.com/larksuite/cli/releases/tag/v1.0.100",
   "skillsLayout": "suite",
-  "officialDomainCount": 28,
+  "officialDomainCount": 25,
   "localPathRepairs": [
     "references/lark-skill-maker/GUIDE.md: ../lark-suite/references/lark-shared/GUIDE.md -> ../lark-shared/GUIDE.md"
   ]
