@@ -1,7 +1,7 @@
 {
   "source": "larksuite/cli",
-  "cliVersion": "1.0.101",
-  "releaseUrl": "https://github.com/larksuite/cli/releases/tag/v1.0.101",
+  "cliVersion": "1.0.102",
+  "releaseUrl": "https://github.com/larksuite/cli/releases/tag/v1.0.102",
   "skillsLayout": "suite",
   "officialDomainCount": 25,
   "localPathRepairs": [
